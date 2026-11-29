@@ -1,0 +1,9 @@
+x,y,z="Mango","Potatoes","Bananas"
+print(x)
+print(y)
+print(z)
+fruits=["Mango_1","Potatoes_2","Bananas_3"]
+x,y,z=fruits
+print(x)
+print(y)
+print(z)
